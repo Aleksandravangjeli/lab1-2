@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Te dhenat e printimit</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+<h2 style="text-align:center;">Vendosni te dhenat per printim:</h2>
+
+<form id="printForm">
+
+    <label>Emri:</label><br>
+    <input type="text" id="emri" placeholder="emri"><br>
+    <span class="error" id="errEmri"></span>
+    <br><br>
+
+    <label>Tipi i lidhjes se librit:</label><br>
+   <div>
+    <input type="radio" name="lidhja" value="thjeshte"> Lidhje e thjeshte (1000 L)
+   </div>
+   <div>
+    <input type="radio" name="lidhja" value="plastifikuar"> Lidhje e plastifikuar (1500 L)
+    </div>
+    <div>
+    <input type="radio" name="lidhja" value="speciale"> Lidhje speciale (lekure) (2000 L)
+   </div>
+   <br>
+    <span class="error" id="errLidhja"></span>
+    
+    <label></label><br>
+    <select id="formati">
+        <option value="">Zgjidhni tipin e letres</option>
+        <option value="500">A5 (500 L)</option>
+        <option value="1000">A4 (1000 L)</option>
+        <option value="1500">A3 (1500 L)</option>
+    </select>
+    <br>
+    <span class="error" id="errFormati"></span>
+    <br><br>
+     <br>
+    <label1 class="option">Printim me ngjyra (500 L)</label1>
+    <input type="checkbox" id="ngjyra"> 
+    <br><br><br>
+
+    <label1 class="option">Perfshi Dedikim (1000 L)</label1>
+    <input type="checkbox" id="dedikim"> <br>
+    <input type="text" id="Dedikim" placeholder="Dedikim"><br><br><br>
+
+ 
+    <label>Totali:</label>
+    <input type="text" id="total" readonly>
+    <br><br><br>
+
+    <button type="reset" id="fshiBtn">Fshi</button>
+    <button type="button" id="llogaritBtn">Llogarit</button>
+
+</form>
+
+</body>
+</html>

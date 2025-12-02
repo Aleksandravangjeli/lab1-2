@@ -1,0 +1,48 @@
+button {
+    width: 130px;
+    height: 40px;
+    font-size: 16px;
+}
+h2 {
+    font-weight: bold;
+    color: rgb(250, 19, 11);
+}
+ label {
+    font-weight: bold;
+    color: black;
+}
+
+ label1 {
+    font-weight: bold;
+    color: black;
+}
+
+#fshiBtn {
+    background-color: rgb(146, 76, 119);
+    color: white;
+    border: 5px solid black;
+}
+
+#fshiBtn:hover {
+    background-color: rgb(28, 58, 224);
+}
+
+#llogaritBtn {
+    background-color: gray;
+    color: black;
+    border: 5px solid black;
+}
+
+.error {
+    color: red;
+    font-size: 13px;
+}
+form {
+    width: 400px;
+    margin: 15px auto;
+    padding: 35px;
+    background: #fcd2f3be;
+    border-radius: 12px;
+    box-shadow: 0 0 15px rgb(245, 40, 4);
+    font-family: Arial, sans-serif;
+}
